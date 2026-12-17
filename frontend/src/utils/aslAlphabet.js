@@ -1,0 +1,28 @@
+export const ASL_LETTERS = [
+  { letter: 'A', cue: 'Closed fist with thumb resting upright beside the index finger.' },
+  { letter: 'B', cue: 'Four fingers straight together pointing up; thumb tucked across palm.' },
+  { letter: 'C', cue: 'All fingers and thumb curved into a clear C crescent shape.' },
+  { letter: 'D', cue: 'Index finger pointing straight up; thumb touches middle/ring/pinky circle.' },
+  { letter: 'E', cue: 'All four fingers curled down tightly; thumb tucked across lower palm.' },
+  { letter: 'F', cue: 'Thumb and index tips pinched into a circle; other three fingers raised.' },
+  { letter: 'G', cue: 'Index finger and thumb extended horizontally parallel to each other.' },
+  { letter: 'H', cue: 'Index and middle fingers extended together horizontally; others folded.' },
+  { letter: 'I', cue: 'Pinky finger straight up; thumb folded across the remaining curled fingers.' },
+  { letter: 'K', cue: 'Index and middle fingers raised in a V; thumb rests between their bases.' },
+  { letter: 'L', cue: 'Index finger straight up and thumb straight out forming a 90° L shape.' },
+  { letter: 'M', cue: 'Thumb tucked underneath the first three folded fingers (index, middle, ring).' },
+  { letter: 'N', cue: 'Thumb tucked underneath the first two folded fingers (index and middle).' },
+  { letter: 'O', cue: 'All fingertips curved forward to touch the thumb tip in a closed O.' },
+  { letter: 'P', cue: 'Like K tilted downward: index points forward, middle points down, thumb between.' },
+  { letter: 'Q', cue: 'Like G tilted downward: index finger and thumb pointing down.' },
+  { letter: 'R', cue: 'Index and middle fingers crossed upright; remaining fingers curled.' },
+  { letter: 'S', cue: 'Tight closed fist with thumb folded across the front of the curled fingers.' },
+  { letter: 'T', cue: 'Closed fist with thumb tucked directly under the index finger knuckle.' },
+  { letter: 'U', cue: 'Index and middle fingers raised straight and pressed together.' },
+  { letter: 'V', cue: 'Index and middle fingers raised and spread apart in a clear V.' },
+  { letter: 'W', cue: 'Index, middle, and ring fingers raised and spread; thumb holds pinky.' },
+  { letter: 'X', cue: 'Index finger hooked like a claw; thumb and remaining fingers curled.' },
+  { letter: 'Y', cue: 'Thumb and pinky extended outward; middle three fingers folded.' },
+]
+
+export const ASL_CUE_MAP = Object.fromEntries(ASL_LETTERS.map((item) => [item.letter, item.cue]))
